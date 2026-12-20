@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=TuxoLogo
+GenericName=Logo-szerű pingvines rajzolóprogram
+GenericName[en]=Logo-style penguin turtle drawing program
+Comment=Rajzolj Logo-szerű kóddal egy felülnézeti Tuxo pingvint irányítva!
+Comment[en]=Draw with Logo-style code by guiding a top-down Tuxo penguin!
+Exec=tuxologo
+Icon=tuxologo
+Terminal=false
+Categories=Education;Graphics;Game;
+Keywords=logo;turtle;teknős;pingvin;rajzolás;programozás;penguin;drawing;coding;

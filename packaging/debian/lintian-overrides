@@ -1,0 +1,10 @@
+# The application bundles its own OFL font (Baloo 2) and loads it from its own directory.
+tuxologo: font-in-non-font-package [usr/share/tuxologo/tuxologo/assets/fonts/*]
+tuxologo: font-outside-font-dir [usr/share/tuxologo/tuxologo/assets/fonts/*]
+# The OFL licence text is kept next to the bundled fonts, as the OFL requires it to travel with the fonts.
+tuxologo: package-contains-documentation-outside-usr-share-doc [usr/share/tuxologo/tuxologo/assets/fonts/OFL.txt]
+# The real launcher is /usr/games/tuxologo; /usr/bin/tuxologo is only a compatibility symlink
+# so the command works even where /usr/games is not on PATH.
+tuxologo: package-section-games-but-has-usr-bin
+# Python package directory inside the private module dir (/usr/share/<pkg>/<pkg>/), the usual layout.
+tuxologo: repeated-path-segment tuxologo [usr/share/tuxologo/tuxologo/]

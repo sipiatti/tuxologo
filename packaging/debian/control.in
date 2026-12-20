@@ -1,0 +1,23 @@
+Package: tuxologo
+Version: @VERSION@
+Architecture: all
+Maintainer: @MAINTAINER@
+Installed-Size: @INSTALLED_SIZE@
+Depends: python3 (>= 3.10), python3-pygame (>= 2.1), python3-numpy
+Recommends: zenity | python3-tk
+Section: games
+Priority: optional
+Homepage: https://github.com/sipiatti/tuxologo
+Description: Logo-style turtle drawing program with a top-down Tuxo penguin
+ TuxoLogo is a friendly Logo-like turtle graphics drawing application
+ where a top-down Tuxo penguin follows your code on a pastel canvas.
+ The split window places a line-numbered, syntax-highlighted code editor
+ with a clickable color palette on the left and a 680x680 drawing canvas
+ with optional grid on the right.
+ .
+ Supports both Hungarian and English Logo commands: movement, pen
+ up/down, colors, lines, arcs, circles, polygons, stars, rays, flood
+ fill, variables, arithmetic expressions, loops, conditionals, and
+ recursive procedures. Programs can be saved in 6 persistent slots or
+ exported to and loaded from files, and finished drawings can be saved
+ as clean PNG images.

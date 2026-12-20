@@ -1,0 +1,45 @@
+.TH TUXOLOGO 6 "2026-12-20" "tuxologo @VERSION@" "Games"
+.SH NAME
+tuxologo \- Logo-style turtle drawing program with a top-down Tuxo penguin
+.SH SYNOPSIS
+.B tuxologo
+.RB [ \-\-mute ]
+.SH DESCRIPTION
+.B tuxologo
+is a Logo-inspired turtle graphics drawing program featuring a top-down Tuxo
+penguin. The split window puts a line-numbered, syntax-highlighted code editor
+with a clickable color palette on the left and a 680x680 drawing canvas with an
+optional coordinate grid on the right.
+.PP
+Both Hungarian and English Logo commands are supported, including movement
+(ELORE/FD, HATRA/BK, JOBBRA/RT, BALRA/LT, UGRAS/SETXY, IRANY/SETH, HAZA/HOME),
+pen and color controls (TOLLFEL/PU, TOLLLE/PD, SZIN/COLOR, HATTER/BG,
+VASTAGSAG/WIDTH, TOROL/CS), shapes and fill (KOR/CIRCLE, KORIV/ARC,
+SOKSZOG/POLY, CSILLAG/STAR, SUGARAK/RAYS, PONT/DOT, KITOLT/FILL), loops
+(ISMET/REPEAT, CIKLUS/FOR, AMIG/WHILE), variables, conditionals (HA/IF), and
+user-defined procedures (ELJARAS/TO ... END).
+.PP
+Programs can be saved into 6 persistent slots or saved to and loaded from
+.IR .tlogo / .logo / .txt
+files on disk, and finished drawings can be exported as clean PNG images.
+.SH OPTIONS
+.TP
+.B \-\-mute
+Start with music and sound effects muted.
+.SH KEYS
+F5 or Ctrl+Enter runs the program; Esc stops a running program or closes help;
+F1 toggles the command reference overlay; Ctrl+S saves to the active slot;
+Ctrl+Z / Ctrl+Y undo and redo; M and S buttons toggle music and sound effects.
+.SH FILES
+.TP
+.I ~/.local/share/tuxologo/slots.json
+Saved program slots (or under
+.IR $XDG_DATA_HOME/tuxologo ).
+.TP
+.I ~/.local/share/tuxologo/settings.json
+Language, audio, grid, and speed preferences.
+.SH AUTHOR
+Siposs Attila <sipiatti@gmail.com>
+.SH LICENSE
+MIT (Expat); application icon CC0 1.0; the bundled Baloo 2 font is under the
+SIL Open Font License 1.1.
